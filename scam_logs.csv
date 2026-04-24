@@ -1,0 +1,4 @@
+timestamp,text,language,risk_level,risk_score,ai_label,confidence
+2026-04-24T21:45:41.237034,urgent do your kyc,fr,HIGH,45,SCAM,0.89
+2026-04-24T21:56:54.492691,"Dear Customer, aapka Airtel Axis Bank Credit Card upgrade ke liye qualify ho gaya hai. 20,000 reward points redem karne ke liye link par click karein: [fake-link]. 24 hrs mein expire ho jayega
+",English,HIGH,35,SCAM,0.83
